@@ -1,2 +1,2 @@
-# oil-nok-divergence-next-day-OSEAX-returns
-Independent research project: This project investigates whether short-term disagreements between crude oil price movements and the Norwegian krone exchange rate carry predictive information for next-day returns on the Oslo Stock Exchange (OSEAX), and whether any such predictability depends on the prevailing market regime.
+Discover full research paper using the link below:
+https://www.linkedin.com/in/arman-joshua-soreng-634981354/
