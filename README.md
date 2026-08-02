@@ -1,2 +1,2 @@
 Discover full research paper using this link:
-https://www.linkedin.com/in/arman-joshua-soreng-634981354/
+https://drive.google.com/file/d/10nIdF0JIx6JM-VDpb-gKxULHpq6a9jQK/view?usp=sharing
